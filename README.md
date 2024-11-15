@@ -13,7 +13,7 @@ Our code is implemented and tested on PyTorch. Following packages are used by ou
 ### RUN
 Train ES.
 ```
-traning.ipynb
+training.ipynb
 ```
 After training is completed, use ES for inference.
 ```
